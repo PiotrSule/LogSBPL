@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Numerical convergence of the single-series moment representation in Eq.~(\ref{eq:log_sbpl_moments}) ($K = 60$) compared with adaptive quadrature and Monte Carlo sample moments ($N = 500{,}000$) for $\mathrm{Log\text{-}SBPL}(10, 0.35, 1.25, 2.0, 1.2)$.}
+\label{tab:sim_series_check}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{crrrr}
+\toprule
+\textbf{Order ($r$)} & \textbf{Truncated Series (Eq.~\ref{eq:log_sbpl_moments})} & \textbf{Numerical Quadrature} & \textbf{Absolute Difference} & \textbf{Simulated ($N = 500{,}000$)} \\
+\midrule
+$1$ & $13.324950$ & $13.324950$ & $1.23e-13$ & $13.332870$ \\
+$2$ & $197.754520$ & $197.754520$ & $2.16e-12$ & $198.057336$ \\
+$3$ & $3215.826901$ & $3215.826901$ & $2.27e-11$ & $3224.574929$ \\
+$4$ & $56674.731467$ & $56674.731467$ & $1.01e-09$ & $56915.176496$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

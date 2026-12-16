@@ -1,0 +1,20 @@
+Package: LogSBPL
+Title: The Five-Parameter Log-Skew Bimodal Power Laplace Distribution
+Version: 0.1.0
+Authors@R: person("Piotr", "Sulewski", email = "piotr.sulewski@upsl.edu.pl", role = c("aut", "cre"))
+Description: Probability density, cumulative distribution, quantile, random generation,
+    interior mode characterization, single-series ordinary moments, ratio characteristics,
+    and profile multi-start maximum likelihood estimation routines for the five-parameter
+    Log-Skew Bimodal Power Laplace (Log-SBPL) distribution on the positive real line.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    stats
+Suggests:
+    ggplot2,
+    patchwork,
+    PriceIndices,
+    Ecdat,
+    LogEBPL
+Config/roxygen2/version: 8.1.1

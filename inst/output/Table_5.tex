@@ -1,0 +1,26 @@
+\begin{table}[htbp]
+\centering
+\caption{Monte Carlo simulation results ($M = 1{,}000$ replications): Bias and Root Mean Squared Error (RMSE) of the MLEs $(\hat{m}, \hat{\sigma}, \hat{a}, \hat{b}, \hat{c})$ across sample sizes $n \in \{50, 100, 250, 500\}$.}
+\label{tab:sim_mle}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{crrrrrrrrrr}
+\toprule
+$n$ & \textbf{Bias($\hat{m}$)} & \textbf{RMSE($\hat{m}$)} & \textbf{Bias($\hat{\sigma}$)} & \textbf{RMSE($\hat{\sigma}$)} & \textbf{Bias($\hat{a}$)} & \textbf{RMSE($\hat{a}$)} & \textbf{Bias($\hat{b}$)} & \textbf{RMSE($\hat{b}$)} & \textbf{Bias($\hat{c}$)} & \textbf{RMSE($\hat{c}$)} \\
+\midrule
+\multicolumn{11}{c}{\textit{Scenario I: Sharp-peak regime ($m = 1.0, \, \sigma = 0.25, \, a = 1.1, \, b = 1.2, \, c = -0.25$)}} \\
+\midrule
+$50$ & 0.0081 & 0.1515 & $-$0.0732 & 0.1478 & 0.0104 & 0.2609 & $-$0.0269 & 0.7918 & 1.1671 & 2.1115 \\
+$100$ & $-$0.0053 & 0.0825 & $-$0.0524 & 0.1106 & 0.0223 & 0.1732 & $-$0.0983 & 0.3789 & 0.4518 & 1.2015 \\
+$250$ & $-$0.0003 & 0.0129 & $-$0.0449 & 0.0721 & $-$0.0032 & 0.0679 & $-$0.1156 & 0.2278 & 0.0813 & 0.1953 \\
+$500$ & 0.0011 & 0.0047 & $-$0.0458 & 0.0676 & $-$0.0126 & 0.0493 & $-$0.1148 & 0.2009 & 0.0830 & 0.1217 \\
+\midrule
+\multicolumn{11}{c}{\textit{Scenario II: Bimodal regime ($m = 10.0, \, \sigma = 0.35, \, a = 1.2, \, b = 2.0, \, c = 1.0$)}} \\
+\midrule
+$50$ & 1.5092 & 2.4717 & 0.0817 & 0.1997 & $-$0.1861 & 0.2948 & 1.0063 & 2.0623 & $-$0.2708 & 1.2244 \\
+$100$ & 0.7219 & 1.6450 & 0.0320 & 0.1427 & $-$0.0887 & 0.1936 & 0.4016 & 1.1176 & $-$0.1101 & 0.7525 \\
+$250$ & 0.3526 & 1.0711 & 0.0147 & 0.0936 & $-$0.0439 & 0.1301 & 0.1497 & 0.6080 & $-$0.0768 & 0.4403 \\
+$500$ & 0.1732 & 0.6773 & 0.0099 & 0.0683 & $-$0.0220 & 0.0845 & 0.0968 & 0.4182 & $-$0.0415 & 0.3099 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

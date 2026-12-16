@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparison of exact theoretical and Monte Carlo simulated ($N = 500{,}000$) summary characteristics for selected $\mathrm{Log\text{-}SBPL}(m, \sigma, a, b, c)$ configurations.}
+\label{tab:sim_moments}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Parameter Configuration} & \textbf{Method} & \textbf{Mean ($\mu$)} & \textbf{Variance} & \textbf{Skewness ($\gamma_1$)} & \textbf{Kurtosis ($\beta_2$)} \\
+\midrule
+Case I: $(10, 0.12, 1.0, 1.0, 0.0)$ & Theoretical & $10.1461$ & $3.1686$ & $1.4138$ & $11.5168$ \\
+\textit{(Symmetric log-Laplace)} & Simulated ($N = 500{,}000$) & $10.1442$ & $3.1623$ & $1.3880$ & $10.9360$ \\
+\midrule
+Case II: $(10, 0.12, 1.2, 1.0, 1.0)$ & Theoretical & $11.8961$ & $14.1579$ & $1.7808$ & $13.0920$ \\
+\textit{(Asymmetric bimodal, $b=1$)} & Simulated ($N = 500{,}000$) & $11.8980$ & $14.2570$ & $1.8444$ & $14.5050$ \\
+\midrule
+Case III: $(10, 0.35, 1.25, 2.0, 1.2)$ & Theoretical & $13.3249$ & $20.2002$ & $0.4673$ & $3.3530$ \\
+\textit{(Asymmetric bimodal, $b=2$)} & Simulated ($N = 500{,}000$) & $13.3192$ & $20.1818$ & $0.4644$ & $3.3329$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

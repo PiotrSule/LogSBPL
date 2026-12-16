@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparison of exact theoretical and Monte Carlo simulated ($N = 500{,}000$) summary characteristics for the ratio $I = X_2 / X_1$ of independent $\mathrm{Log\text{-}SBPL}(\boldsymbol{\theta}_j)$ variables ($j = 1, 2$).}
+\label{tab:sim_ratio}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+\textbf{Configuration} & \textbf{Method} & \textbf{Mean ($\mu_I$)} & \textbf{Variance} & \textbf{Skewness ($\gamma_{1,I}$)} & \textbf{Kurtosis ($\beta_{2,I}$)} \\
+\midrule
+\textbf{Ratio I: Equal-scale log-Laplace} & Theoretical & $1.2244$ & $0.0634$ & $1.1461$ & $7.7976$ \\
+\footnotesize{$\boldsymbol{\theta}_1 = (10, 0.10, 1, 1, 0), \; \boldsymbol{\theta}_2 = (12, 0.10, 1, 1, 0)$} & Simulated ($N = 500{,}000$) & $1.2247$ & $0.0634$ & $1.1376$ & $7.6882$ \\
+\midrule
+\textbf{Ratio II: Asymmetric bimodal ($b=1$)} & Theoretical & $1.0441$ & $0.1510$ & $1.1696$ & $6.0860$ \\
+\footnotesize{$\boldsymbol{\theta}_1 = (10, 0.10, 1.2, 1, 1), \; \boldsymbol{\theta}_2 = (12, 0.12, 0.85, 1, 0.8)$} & Simulated ($N = 500{,}000$) & $1.0438$ & $0.1509$ & $1.1709$ & $6.1321$ \\
+\midrule
+\textbf{Ratio III: Asymmetric bimodal ($b=2$)} & Theoretical & $0.9562$ & $0.1330$ & $1.0334$ & $4.0384$ \\
+\footnotesize{$\boldsymbol{\theta}_1 = (10, 0.25, 1.2, 2, 1.2), \; \boldsymbol{\theta}_2 = (11, 0.28, 0.9, 2.2, 1)$} & Simulated ($N = 500{,}000$) & $0.9563$ & $0.1329$ & $1.0332$ & $4.0310$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

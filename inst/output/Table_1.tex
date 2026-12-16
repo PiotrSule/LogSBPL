@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Comparison of exact theoretical quantiles (Theorem~\ref{thm:log_sbpl_quantile}) and Monte Carlo simulated quantiles ($N = 500{,}000$) for selected $\mathrm{Log\text{-}SBPL}(m, \sigma, a, b, c)$ configurations.}
+\label{tab:sim_quantiles}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Parameter Configuration} & \textbf{Method} & $Q(0.05)$ & $Q(0.25)$ & $Q(0.50)$ & $Q(0.75)$ & $Q(0.95)$ \\
+\midrule
+Case I: $(10, 0.12, 1.0, 1.0, 0.0)$ & Theoretical & $7.5858$ & $9.2019$ & $10.0000$ & $10.8673$ & $13.1826$ \\
+\textit{(Symmetric log-Laplace)} & Simulated ($N = 500{,}000$) & $7.5809$ & $9.2024$ & $10.0011$ & $10.8686$ & $13.1836$ \\
+\midrule
+Case II: $(10, 0.12, 1.2, 1.0, 1.0)$ & Theoretical & $7.1598$ & $9.1291$ & $11.5246$ & $13.6004$ & $18.4753$ \\
+\textit{(Asymmetric bimodal, $b=1$)} & Simulated ($N = 500{,}000$) & $7.1549$ & $9.1300$ & $11.5264$ & $13.6032$ & $18.4676$ \\
+\midrule
+Case III: $(10, 0.35, 1.25, 2.0, 1.2)$ & Theoretical & $6.8359$ & $9.0978$ & $13.3860$ & $16.1131$ & $20.9568$ \\
+\textit{(Asymmetric bimodal, $b=2$)} & Simulated ($N = 500{,}000$) & $6.8348$ & $9.1040$ & $13.3794$ & $16.1242$ & $20.9766$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
