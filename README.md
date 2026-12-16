@@ -31,7 +31,7 @@ LogSBPL/
 
 ```r
 # install.packages("devtools")
-devtools::install_github("PiotrSulewski/LogSBPL")
+devtools::install_github("PiotrSule/LogSBPL")
 ```
 
 ## Quick Example
