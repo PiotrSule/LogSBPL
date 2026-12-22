@@ -20,11 +20,11 @@ LogSBPL/
 └── inst/
     ├── scripts/
     │   └── 01_section2_SBPL.R, Table_5.R,
-    │       Tables_6_9_Figure_2.R, Tables_10_13_Figure_3.R
+    │       Tables_6_9_Figure_2.R, Tables_10_13_Figure_3.R, Table_14.R
     └── output/
         └── Figure_1.pdf, Figure_2.pdf, Figure_3.pdf,
             Table_1.tex, Table_2.tex, Table_3.tex, Table_4.tex,
-            Table_5.tex, Table_6_9.tex, Table_10_13.tex
+            Table_5.tex, Table_6_9.tex, Table_10_13.tex, Table_14.tex
 ```
 
 ## Installation
